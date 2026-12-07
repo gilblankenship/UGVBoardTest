@@ -36,7 +36,7 @@ struct_message myData;
 // 2 as [STA] mode(connecting), it will connect to know wifi.
 // 3 as [STA] mode(connected)
 // 4 as [STA] in the first 10s, if there is none, setting up [AP] mode.
-#define DEFAULT_WIFI_MODE 4
+#define DEFAULT_WIFI_MODE 1  // was 4: skips a 20 s attempt to join Waveshare factory WiFi on every boot
 
 String MAC_ADDRESS;
 IPAddress IP_ADDRESS;
